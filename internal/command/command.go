@@ -45,7 +45,7 @@ type Environment struct {
 	// host's own.
 	Network ssdp.Network
 	// Client is what devices are asked through. Nil is one that follows
-	// no redirect and waits ten seconds.
+	// no redirect, asks no proxy and waits ten seconds.
 	Client upnp.Doer
 
 	// saying is held while a line is said: several things happen at
@@ -103,7 +103,14 @@ func Run(ctx context.Context, env Environment) int {
 	env.saying = &sync.Mutex{}
 
 	if env.Client == nil {
+		// A transport of its own, and not the default one, which asks
+		// the proxy the environment names: a device is on the local
+		// network, where that proxy does not stand.
+		direct := &http.Transport{}
+		defer direct.CloseIdleConnections()
+
 		env.Client = &http.Client{
+			Transport:     direct,
 			Timeout:       timeout,
 			CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse },
 		}
