@@ -1,0 +1,10 @@
+description: "A Go library for UPnP control points: device descriptions, SOAP actions, events and SSDP discovery, on the standard library alone"
+topics:
+  - go
+  - go-library
+  - golang
+  - iot
+  - local-network
+  - soap
+  - ssdp
+  - upnp
