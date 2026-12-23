@@ -4,8 +4,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/forkcloser/go-upnp/ssdp"
-	"github.com/forkcloser/go-upnp/ssdp/ssdptest"
+	"go.farcloser.world/upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp/ssdptest"
 )
 
 // FuzzMessage: whatever a device sends to the group is an advertisement

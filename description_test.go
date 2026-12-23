@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/upnptest"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // wait bounds every wait of a test; generous, for a loaded runner.

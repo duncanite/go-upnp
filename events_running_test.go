@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/upnptest"
+	"go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // running is the goroutines that run upnp's own code, as the runtime
@@ -31,7 +31,7 @@ func running() map[string]string {
 	found := map[string]string{}
 
 	for one := range strings.SplitSeq(string(stacks), "\n\n") {
-		if strings.Contains(one, "\ngithub.com/forkcloser/go-upnp.") {
+		if strings.Contains(one, "\ngo.farcloser.world/upnp.") {
 			name, _, _ := strings.Cut(one, " [")
 			found[name] = one
 		}

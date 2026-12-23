@@ -27,7 +27,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/forkcloser/go-upnp/internal/urn"
+	"go.farcloser.world/upnp/internal/urn"
 )
 
 // The search targets every device knows. Any device type, any service

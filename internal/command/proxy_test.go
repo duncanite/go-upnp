@@ -8,7 +8,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/forkcloser/go-upnp/internal/command"
+	"go.farcloser.world/upnp/internal/command"
 )
 
 // proxy is a proxy the environment names for the whole of this test

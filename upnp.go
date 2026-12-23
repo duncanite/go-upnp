@@ -37,7 +37,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/forkcloser/go-upnp/internal/urn"
+	"go.farcloser.world/upnp/internal/urn"
 )
 
 // Doer does an HTTP request: an *http.Client is one.

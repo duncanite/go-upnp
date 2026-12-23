@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/forkcloser/go-upnp/internal/urn"
+	"go.farcloser.world/upnp/internal/urn"
 )
 
 // kind is what a message is, of those a control point hears.

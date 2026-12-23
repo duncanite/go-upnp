@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp"
 )
 
 // TestWhatIsKeptCostsWhatWasHeard: what a Browser keeps of an

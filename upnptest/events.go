@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
+	upnp "go.farcloser.world/upnp"
 )
 
 // Subscription is one request about a subscription a Device was sent: a

@@ -16,7 +16,7 @@ import (
 	"strings"
 	"sync"
 
-	upnp "github.com/forkcloser/go-upnp"
+	upnp "go.farcloser.world/upnp"
 )
 
 // What a new Device is: a light with a switch, and a dimmer embedded in
