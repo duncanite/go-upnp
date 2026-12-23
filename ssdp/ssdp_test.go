@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/forkcloser/go-upnp/ssdp"
-	"github.com/forkcloser/go-upnp/ssdp/ssdptest"
+	"go.farcloser.world/upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp/ssdptest"
 )
 
 // wait bounds every wait of a test; generous, for a loaded runner. quiet

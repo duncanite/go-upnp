@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/upnptest"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // said is a device that answers everything with one body.

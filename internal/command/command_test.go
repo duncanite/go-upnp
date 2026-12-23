@@ -12,11 +12,11 @@ import (
 	"testing"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/internal/command"
-	"github.com/forkcloser/go-upnp/ssdp"
-	"github.com/forkcloser/go-upnp/ssdp/ssdptest"
-	"github.com/forkcloser/go-upnp/upnptest"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/internal/command"
+	"go.farcloser.world/upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp/ssdptest"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // wait bounds every wait of a test; generous, for a loaded runner.

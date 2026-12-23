@@ -3,7 +3,7 @@ package urn_test
 import (
 	"testing"
 
-	"github.com/forkcloser/go-upnp/internal/urn"
+	"go.farcloser.world/upnp/internal/urn"
 )
 
 // TestServes: a type serves for itself at its version or an earlier

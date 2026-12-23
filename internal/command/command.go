@@ -17,8 +17,8 @@ import (
 	"sync"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/ssdp"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/ssdp"
 )
 
 // How the command ends.

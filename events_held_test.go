@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/forkcloser/go-upnp"
+	"go.farcloser.world/upnp"
 )
 
 // TestWhatAWatchLeftBehindHolds: the events a Watch has not told yet

@@ -16,8 +16,8 @@ import (
 	"testing"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/upnptest"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // served is a Subscriber on a server of the test's, and the URL devices

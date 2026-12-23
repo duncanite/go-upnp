@@ -1,3 +1,3 @@
-module github.com/forkcloser/go-upnp
+module go.farcloser.world/upnp
 
 go 1.27.0

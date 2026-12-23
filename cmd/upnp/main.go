@@ -9,7 +9,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/forkcloser/go-upnp/internal/command"
+	"go.farcloser.world/upnp/internal/command"
 )
 
 func main() {

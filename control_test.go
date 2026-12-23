@@ -13,8 +13,8 @@ import (
 	"testing"
 	"testing/iotest"
 
-	upnp "github.com/forkcloser/go-upnp"
-	"github.com/forkcloser/go-upnp/upnptest"
+	upnp "go.farcloser.world/upnp"
+	"go.farcloser.world/upnp/upnptest"
 )
 
 // power is the switch of a test device, written by hand as a program

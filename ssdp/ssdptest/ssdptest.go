@@ -15,8 +15,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/forkcloser/go-upnp/internal/urn"
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/internal/urn"
+	"go.farcloser.world/upnp/ssdp"
 )
 
 // errUnplugged is what a link that was closed reads.
